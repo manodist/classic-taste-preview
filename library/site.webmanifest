@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "고전의 취향 도서관",
+  "short_name": "고전 도서관",
+  "description": "바다 정원과 14m 중앙 서가에서 고전 속 주인공들과 함께 읽는 온라인 도서관",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#120f0c",
+  "theme_color": "#120f0c",
+  "lang": "ko-KR",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
