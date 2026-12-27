@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#231711">
+  <base href="/classic-taste-preview/">
+  <title>고전의 취향 · 검수용 무료 미리보기</title>
+  <link rel="icon" href="./taste/icon-32.png">
+  <style>
+    /* 월넛색 표지에 금박을 두른 책처럼, 작은 화면에서는 두 장면을 세로로 펼칩니다. */
+    *{box-sizing:border-box}
+    :root{color-scheme:dark;--gold:#e0bd7c;--line:#a57b48;--ivory:#fff4dc;--serif:"Iowan Old Style","KoPub Batang","Nanum Myeongjo","AppleMyungjo","Batang",serif}
+    body{margin:0;background:radial-gradient(ellipse at 50% -10%,#563729 0,transparent 68%),#211510;color:var(--ivory);font:16px/1.6 "Apple SD Gothic Neo","Malgun Gothic",sans-serif;min-height:100svh;display:grid;place-items:center;word-break:keep-all;overflow-wrap:break-word}
+    body::before{position:fixed;content:"";inset:14px;border:1px solid #ba90536e;outline:1px solid #ba905339;outline-offset:4px;pointer-events:none}
+    main{width:min(900px,calc(100% - 88px));text-align:center;padding:48px 0}
+    header{margin-bottom:34px}
+    .ornament{display:flex;align-items:center;justify-content:center;gap:17px;color:var(--gold)}
+    .ornament::before,.ornament::after{content:"";height:1px;width:79px;background:linear-gradient(90deg,transparent,var(--line))}
+    .ornament::after{transform:rotate(180deg)}
+    h1,h2,p{margin:0;text-wrap:balance}
+    h1,h2{font-family:var(--serif);font-weight:600;line-height:1.3}
+    h1{font-size:clamp(35px,5vw,54px);letter-spacing:.06em;margin:10px 0}
+    header p{color:#e4cfb4;font-size:15px}
+    .choices{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    article{background:#302019;border:1px solid #967040;box-shadow:0 16px 34px #10070242;position:relative;display:flex;flex-direction:column}
+    .scene{height:183px;position:relative;overflow:hidden;border-bottom:1px solid #9c7542}
+    .shelf{background:radial-gradient(ellipse at center bottom,#936137,#553523 70%,#321f16);display:flex;align-items:end;justify-content:center;gap:10px}
+    .shelf::after{content:"";position:absolute;inset:auto 0 0;height:14px;background:linear-gradient(#c29867,#885434 22%,#54341f 39%,#372216 82%,#b0824a)}
+    .shelf img{width:23%;height:auto;max-height:83%;object-fit:contain;object-position:bottom;margin-bottom:14px;filter:drop-shadow(6px 5px 6px #180a04a1)}
+    .garden img{display:block;object-fit:cover;width:100%;height:100%;object-position:center 49%}
+    .copy{display:grid;gap:11px;justify-items:center;padding:22px 18px 26px;flex:1;align-content:start}
+    .number{font:italic 15px Georgia,serif;color:var(--gold);letter-spacing:.11em}
+    h2{font-size:26px;letter-spacing:.02em}
+    .copy p{font-size:14px;color:#e0ccb5}
+    .action{min-height:48px;padding:11px 18px;background:var(--gold);color:#2e1d12;display:flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;font-size:15px;font-weight:700;transition:background .2s;white-space:nowrap;margin:0 24px 24px}
+    .action:hover,.action:focus-visible{background:#f6d9a2}
+    .action:focus-visible{outline:2px solid var(--ivory);outline-offset:4px}
+    .action b{font-size:20px;line-height:1;transition:transform .2s}
+    .action:hover b{transform:translateX(4px)}
+    .action[aria-disabled]{background:transparent;border:1px solid #876640;color:#d7bf9f;font-size:14px}
+    .action small{color:var(--gold);font-size:12px;border-left:1px solid #876640;padding-left:12px}
+    @media(max-width:760px){
+      body::before{inset:9px;outline-offset:3px}
+      main{width:min(425px,calc(100% - 44px));padding:28px 0}
+      header{margin-bottom:19px}header p{font-size:13px}h1{margin:5px 0 8px}
+      .choices{grid-template-columns:1fr;gap:15px}
+      .scene{height:clamp(110px,32vw,136px)}.copy{padding:13px 10px 15px;gap:4px}
+      h2{font-size:22px}.copy p{font-size:13px}
+      .action{margin:0 14px 14px;gap:7px;font-size:14px;padding:10px 4px}
+      .action[aria-disabled]{font-size:clamp(12px,3.5vw,14px)}.action small{font-size:11px;padding-left:7px}
+      .number{display:none}
+    }
+    @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="ornament" aria-hidden="true">
+        <svg width="54" height="33" viewBox="0 0 54 33" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.4">
+          <path d="M27 29Q18 22 5 23V4Q18 4 27 11Q36 4 49 4V23Q36 22 27 29ZM27 11V29M5 8H1V27Q16 26 27 31Q38 26 53 27V8H49M27 0L29 3L27 6L25 3Z"/>
+        </svg>
+      </div>
+      <h1>고전의 취향</h1>
+      <p>정식 운영 주소와 별도로 마련한 검수용 무료 미리보기입니다.</p>
+    </header>
+    <section class="choices" aria-label="테스트할 화면 선택">
+      <article>
+        <div class="scene shelf" aria-hidden="true">
+          <img src="./taste/covers/purple/tom-sawyer.webp" alt="">
+          <img src="./taste/covers/purple/anne-of-green-gables.webp" alt="">
+          <img src="./taste/covers/purple/robinson-crusoe.webp" alt="">
+        </div>
+        <div class="copy"><span class="number" aria-hidden="true">I</span><h2>고전의 취향</h2><p>책 탐색에서 ‘추억과 동심’ 서가를 만나보세요.</p></div>
+        <a class="action" href="./taste/">고전의 취향 앱 테스트 보기 <b aria-hidden="true">→</b></a>
+      </article>
+      <article>
+        <div class="scene garden"><img src="./taste/library/gate-night.webp" alt="달빛이 비치는 도서관 정원 대문"></div>
+        <div class="copy"><span class="number" aria-hidden="true">II</span><h2>고전의 취향 도서관</h2><p>정원 대문은 앱의 도서관 메뉴에서 볼 수 있어요.</p></div>
+        <!-- 개관 전에는 연결되지 않는 주소를 열지 않도록 안내만 표시합니다. -->
+        <span class="action" aria-disabled="true" data-href="./library/">고전의 취향 도서관 테스트 보기 <small>준비 중</small></span>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

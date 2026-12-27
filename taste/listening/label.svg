@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <!-- 클래식 음반의 라벨(테마곡은 label-theme.svg): 무늬 없이 와인빛 바탕에 금테와 가는 금선만 둡니다. 새틴 같은 결은 listening.css에서 얹습니다. -->
+  <defs>
+    <radialGradient id="w"><stop offset=".1" stop-color="#8a2c33"/><stop offset=".6" stop-color="#6b1e26"/><stop offset="1" stop-color="#430f16"/></radialGradient>
+    <linearGradient id="g" x2="1" y2="1"><stop stop-color="#f7e2ac"/><stop offset=".35" stop-color="#b98a45"/><stop offset=".6" stop-color="#f0d597"/><stop offset="1" stop-color="#94692d"/></linearGradient>
+  </defs>
+  <circle cx="120" cy="120" r="119" fill="url(#g)"/>
+  <circle cx="120" cy="120" r="113" fill="url(#w)"/>
+  <circle cx="120" cy="120" r="101" fill="none" stroke="url(#g)" stroke-width="1.8"/>
+  <circle cx="120" cy="120" r="25" fill="url(#g)"/>
+  <circle cx="120" cy="120" r="20" fill="#430f16"/>
+</svg>
