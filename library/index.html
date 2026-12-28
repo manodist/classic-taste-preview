@@ -5,17 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>고전의 취향 도서관</title>
     <meta name="description" content="바다 정원과 14m 중앙 서가, 벽난로 라운지에서 고전 주인공들과 함께 책을 읽는 무료 온라인 도서관입니다." />
-    <meta name="robots" content="noindex, nofollow" />
-    <link rel="canonical" href="https://manodist.github.io/classic-taste-preview/library/" />
+    <link rel="canonical" href="https://classic-lib.netlify.app/" />
     <!-- 카카오톡·스레드 등 링크 공유 미리보기: 썸네일을 바꾸면 ?v= 숫자를 올려 주세요 -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="고전의 취향" />
     <meta property="og:locale" content="ko_KR" />
-    <meta property="og:url" content="https://manodist.github.io/classic-taste-preview/library/" />
+    <meta property="og:url" content="https://classic-lib.netlify.app/" />
     <meta property="og:title" content="고전의 취향 도서관" />
     <meta property="og:description" content="바다 정원과 14m 중앙 서가, 벽난로 라운지에서 고전 주인공들과 함께 책을 읽는 무료 온라인 도서관입니다." />
-    <meta property="og:image" content="https://manodist.github.io/classic-taste-preview/library/share/og.jpg?v=1" />
-    <meta property="og:image:secure_url" content="https://manodist.github.io/classic-taste-preview/library/share/og.jpg?v=1" />
+    <meta property="og:image" content="https://classic-lib.netlify.app/share/og.jpg?v=1" />
+    <meta property="og:image:secure_url" content="https://classic-lib.netlify.app/share/og.jpg?v=1" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:type" content="image/jpeg" />
@@ -23,7 +22,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="고전의 취향 도서관" />
     <meta name="twitter:description" content="바다 정원과 14m 중앙 서가, 벽난로 라운지에서 고전 주인공들과 함께 책을 읽는 무료 온라인 도서관입니다." />
-    <meta name="twitter:image" content="https://manodist.github.io/classic-taste-preview/library/share/og.jpg?v=1" />
+    <meta name="twitter:image" content="https://classic-lib.netlify.app/share/og.jpg?v=1" />
     <!-- 홈 화면·바탕화면에 앱으로 저장하기 -->
     <meta name="theme-color" content="#16110d" />
     <meta name="mobile-web-app-capable" content="yes" />
@@ -52,6 +51,8 @@
         color: #f6efe2;
       }
       .library-loader {
+        /* 창의 짧은 변(vmin)에 비례하는 크기 단위: 768px에서 1px. 그림·글·간격이 함께 커지고 작아집니다. */
+        --u: clamp(0.82px, 0.13vmin, 1.9px);
         position: fixed;
         inset: 0;
         z-index: 90;
@@ -76,10 +77,10 @@
       @media (min-width: 640px) {
         .library-loader {
           padding:
-            max(24px, env(safe-area-inset-top))
-            max(24px, env(safe-area-inset-right))
-            max(24px, env(safe-area-inset-bottom))
-            max(24px, env(safe-area-inset-left));
+            max(calc(24 * var(--u)), env(safe-area-inset-top))
+            max(calc(24 * var(--u)), env(safe-area-inset-right))
+            max(calc(24 * var(--u)), env(safe-area-inset-bottom))
+            max(calc(24 * var(--u)), env(safe-area-inset-left));
         }
       }
       .library-loader-frame {
@@ -88,7 +89,7 @@
         height: 100%;
         box-sizing: border-box;
         border: 1px solid rgba(200, 155, 75, 0.26);
-        border-radius: 14px;
+        border-radius: calc(14 * var(--u));
         box-shadow:
           inset 0 0 0 4px rgba(22, 17, 13, 0.58),
           inset 0 0 0 5px rgba(200, 155, 75, 0.11);
@@ -96,7 +97,7 @@
         grid-template-rows: 1fr auto 1fr;
         align-items: center;
         justify-items: center;
-        padding: 20px 18px;
+        padding: calc(20 * var(--u)) calc(18 * var(--u));
         overflow: hidden;
       }
       .library-loader-center {
@@ -106,12 +107,12 @@
         align-items: center;
         text-align: center;
         width: 100%;
-        max-width: 380px;
+        max-width: calc(460 * var(--u));
       }
       .library-loader-emblem {
-        width: 64px;
-        height: 64px;
-        margin-bottom: 16px;
+        width: calc(116 * var(--u));
+        height: calc(116 * var(--u));
+        margin-bottom: calc(16 * var(--u));
         flex-shrink: 0;
       }
       .library-loader-halo {
@@ -135,7 +136,7 @@
       .library-loader-title {
         margin: 0;
         font-family: "Noto Serif KR", "Nanum Myeongjo", Georgia, serif;
-        font-size: clamp(20px, 5.4vw, 28px);
+        font-size: max(24px, calc(34 * var(--u)));
         font-weight: 600;
         line-height: 1.3;
         letter-spacing: 0.05em;
@@ -145,9 +146,9 @@
         white-space: nowrap;
       }
       .library-loader-track {
-        margin-top: 22px;
-        width: min(240px, 74vw);
-        height: 3px;
+        margin-top: calc(22 * var(--u));
+        width: min(calc(340 * var(--u)), 74vw);
+        height: max(3px, calc(3 * var(--u)));
         border-radius: 999px;
         background: rgba(200, 155, 75, 0.18);
         overflow: hidden;
@@ -160,9 +161,9 @@
         transition: width 320ms cubic-bezier(0.22, 1, 0.36, 1);
       }
       .library-loader-stage {
-        margin: 14px 0 0;
+        margin: calc(14 * var(--u)) 0 0;
         min-height: 1.5em;
-        font-size: clamp(12.5px, 3.4vw, 14px);
+        font-size: clamp(12.5px, calc(16 * var(--u)), 25px);
         line-height: 1.5;
         color: rgba(246, 239, 226, 0.84);
         text-wrap: balance;
@@ -171,12 +172,38 @@
         grid-row: 3;
         align-self: end;
         width: 100%;
-        max-width: 460px;
+        max-width: calc(460 * var(--u));
         display: flex;
         flex-direction: column;
         align-items: center;
         text-align: center;
         padding-bottom: 4px;
+      }
+      /* 낮고 넓은 창(휴대폰 가로 등): 그림은 왼쪽, 제목·막대·글은 오른쪽에 둡니다. */
+      @media (orientation: landscape) and (max-height: 500px) {
+        .library-loader-center {
+          display: grid;
+          grid-template-columns: auto auto;
+          justify-content: center;
+          justify-items: center;
+          -moz-column-gap: calc(28 * var(--u));
+               column-gap: calc(28 * var(--u));
+          max-width: none;
+        }
+        .library-loader-center > * { grid-column: 2; }
+        .library-loader-center > .library-loader-emblem {
+          grid-column: 1;
+          grid-row: 1 / span 4;
+          align-self: center;
+          margin: 0;
+          width: calc(120 * var(--u));
+          height: calc(120 * var(--u));
+        }
+        .library-loader-track { margin-top: calc(14 * var(--u)); }
+        .library-loader-stage { margin-top: calc(10 * var(--u)); }
+        /* 높이를 아끼려고 명언은 넓게 펴서 한 줄에 가깝게 둡니다. */
+        .library-loader-footer { max-width: calc(760 * var(--u)); }
+        .library-loader-footer .library-loader-quote { max-width: 100%; }
       }
       @media (prefers-reduced-motion: reduce) {
         .library-loader { transition: none; }
@@ -184,9 +211,9 @@
         .library-loader-fill { transition: none; }
       }
     </style>
-    <script type="module" crossorigin src="/classic-taste-preview/library/assets/index-BGi3Ss_Z.js"></script>
-    <link rel="modulepreload" crossorigin href="/classic-taste-preview/library/assets/three-BpK97ty-.js">
-    <link rel="stylesheet" crossorigin href="/classic-taste-preview/library/assets/index-CBPOoWO-.css">
+    <script type="module" crossorigin src="/classic-taste-preview/library/assets/index-DArSi3ri.js"></script>
+    <link rel="modulepreload" crossorigin href="/classic-taste-preview/library/assets/three-XQh3Ztgh.js">
+    <link rel="stylesheet" crossorigin href="/classic-taste-preview/library/assets/index-D_xV7Nhs.css">
   </head>
   <body>
     <div id="library-boot-screen" class="library-loader" role="status" aria-live="polite" aria-label="고전의 취향 도서관 입장 준비 중">
@@ -218,6 +245,6 @@
         <div class="library-loader-footer" aria-hidden="true"></div>
       </div>
     </div>
-    <div id="root"></div>
+    <div id="root"></div>
   </body>
 </html>
