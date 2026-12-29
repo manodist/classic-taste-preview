@@ -35,10 +35,14 @@
     <link rel="manifest" href="/classic-taste-preview/library/site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- 글꼴은 뒤에서 받습니다. 그냥 부르면 글꼴 서버가 답할 때까지 불러오는 화면도 도서관도 시작하지 못합니다. -->
     <link
       href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;600;700&display=swap"
       rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;600;700&display=swap" /></noscript>
     <!-- 초기 입장 화면 인라인 스타일: 느린 모바일 통신에서도 흰·검은 번쩍임 없이 다크 월넛 서재 무드를 즉시 표시합니다. -->
     <style>
       html, body, #root {
@@ -211,7 +215,7 @@
         .library-loader-fill { transition: none; }
       }
     </style>
-    <script type="module" crossorigin src="/classic-taste-preview/library/assets/index-DMKFKFnl.js"></script>
+    <script type="module" crossorigin src="/classic-taste-preview/library/assets/index-DvU2GuXM.js"></script>
     <link rel="modulepreload" crossorigin href="/classic-taste-preview/library/assets/three-DE4n6K7f.js">
     <link rel="stylesheet" crossorigin href="/classic-taste-preview/library/assets/index-DTgdLAza.css">
   </head>
