@@ -1,0 +1,1 @@
+const e=new Set(["purple-01-tom-sawyer","purple-02-anne-of-green-gables","purple-03-robinson-crusoe","little-prince","old-man-sea","les-miserables","daddy-long-legs","anne-diary","faust","frankenstein"]);export{e as L};
