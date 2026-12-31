@@ -1,0 +1,1 @@
+import{j as e,B as s,I as t}from"./index-BbN3i_SE.js";import{L as o}from"./links-DIMAOY1H.js";function i({bookId:r}){return o.has(r)?e.jsx("div",{className:"prequel-book-shortcut",children:e.jsxs("button",{type:"button",className:"prequel-link",onClick:()=>t(r),children:[e.jsx(s,{size:13,"aria-hidden":"true"})," 프리퀄 게임 체험"]})}):null}export{i as P};
