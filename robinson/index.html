@@ -1,19 +1,26 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="ko">
-  <head>
-    <meta name="robots" content="noindex,nofollow,noarchive" />
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width,initial-scale=1,viewport-fit=cover"
-    />
-    <meta name="theme-color" content="#102c37" />
-    <title>로빈슨 크루소 · 퍼플 클래식</title>
-    <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="/classic-taste-preview/robinson/assets/index-DVYtcnd5.js"></script>
-    <link rel="stylesheet" crossorigin href="/classic-taste-preview/robinson/assets/index-CkBaSHjz.css">
-  </head>
-  <body style="margin: 0">
-    <div id="root"></div>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>로빈슨 크루소 · 새 체험 주소</title>
+  <style>
+    body{margin:0;display:grid;min-height:100svh;place-items:center;background:#102c37;color:#fff7df;font:1rem/1.7 system-ui,sans-serif;text-align:center;word-break:keep-all}
+    main{padding:1.5rem} h1{font-size:1.6rem} a{display:inline-block;background:#ffdb80;color:#102c37;padding:.65rem 1.2rem;border-radius:2rem;font-weight:bold}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>로빈슨 크루소</h1>
+    <p>새 체험 주소로 이동합니다.</p>
+    <a id="move" href="https://manodist.github.io/purple-robinson-crusoe-preview/">게임 열기</a>
+  </main>
+  <script>
+    // 목적지는 고정하고 공유받은 장면과 화면 위치만 이어갑니다.
+    const link = document.getElementById("move");
+    link.href += location.search + location.hash;
+    location.replace(link.href);
+  </script>
+</body>
 </html>
